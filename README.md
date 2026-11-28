@@ -1,3 +1,6 @@
+This skill is useful in real project. we have been facing this issue many times in real world if two developers are working on same files then , it will be conflict in  a file. I understood this issue means how to reslove the conflict ? what are the things which should be taken care in real projects ? I got the learning on this skill
+
+
 <div align="center">
 
 # 🎉 Congratulations prajwal366! 🎉
